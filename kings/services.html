@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Services - TANT ARTS | Online Marketing, Branding, Photography & Videography</title>
+    <meta name="description"
+        content="Explore TANT ARTS services: online marketing, branding, photography, and videography. We build visibility and produce videos that convert.">
+    <meta name="keywords"
+        content="TANT ARTS, online marketing, branding, online visibility, photography, videography, reels, ads, content creation, creative agency, Nairobi Kenya">
+    <meta name="author" content="TANT ARTS">
+    <meta name="robots" content="index, follow">
+
+    <link rel="icon" type="image/png" href="images/logo-placeholder.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <style>
+    :root {
+      --primary-orange: #F5B301;
+      --primary-green: #1A1F26;
+      --primary-blue: #1A1F26;
+      --dark-navy: #0F1216;
+      --light-gray: #0F1216;
+      --text-dark: #FFFFFF;
+      --text-light: #B0B7C3;
+      --desktop-nav-height: 80px;
+      --white: #0F1216;
+      --success-green: #28a745;
+      --danger-red: #dc3545;
+      --warning-yellow: #F5B301;
+      --whatsapp-green: #25D366;
+      --border-soft: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      color: var(--text-light);
+      overflow-x: hidden;
+      background-color: var(--white);
+      max-width: 100vw;
+    }
+
+    html {
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    /* Social Header */
+    .social-header {
+      background: var(--primary-green);
+      padding: 10px 0;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1065;
+      transition: all 0.3s ease;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .social-header-content {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 0 25px;
+      position: relative;
+    }
+
+    .contact-info {
+      position: absolute;
+      right: 25px;
+      display: flex;
+      gap: 20px;
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .contact-info span {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+    }
+
+    .social-links a {
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 1.1rem;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-soft);
+      text-decoration: none;
+    }
+
+    .social-links a:hover {
+      color: var(--primary-orange);
+      background: rgba(245, 179, 1, 0.12);
+      transform: translateY(-2px);
+    }
+
+    /* Desktop Navigation */
+    .desktop-nav {
+      position: fixed;
+      top: 55px;
+      left: 0;
+      right: 0;
+      background: var(--dark-navy);
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.35);
+      z-index: 1060;
+      height: var(--desktop-nav-height);
+      transition: all 0.3s ease;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .desktop-nav-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+      padding: 0 15px;
+    }
+
+    .desktop-logo {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      color: var(--text-dark);
+      gap: 15px;
+    }
+
+    .desktop-logo img {
+      width: 50px;
+      height: 50px;
+      object-fit: contain;
+      border-radius: 8px;
+      border: 1px solid var(--border-soft);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      line-height: 1;
+    }
+
+    .logo-subtitle {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      line-height: 1;
+    }
+
+    .desktop-nav-menu {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .desktop-nav-link {
+      color: rgba(255, 255, 255, 0.9);
+      text-decoration: none;
+      font-weight: 500;
+      padding: 8px 0;
+      position: relative;
+      transition: all 0.3s ease;
+      font-size: 0.95rem;
+    }
+
+    .desktop-nav-link:hover,
+    .desktop-nav-link.active {
+      color: var(--primary-orange);
+    }
+
+    .desktop-nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--primary-orange);
+      transition: width 0.3s ease;
+    }
+
+    .desktop-nav-link:hover::after,
+    .desktop-nav-link.active::after {
+      width: 100%;
+    }
+
+    /* Mobile Menu Toggle */
+    .mobile-menu-toggle {
+      display: none;
+      background: var(--primary-orange);
+      border: none;
+      border-radius: 10px;
+      width: 50px;
+      height: 50px;
+      color: #000;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(245, 179, 1, 0.25);
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .mobile-menu-toggle:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(245, 179, 1, 0.35);
+      background: var(--primary-orange);
+    }
+
+    .hamburger-icon {
+      width: 24px;
+      height: 20px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .hamburger-line {
+      width: 100%;
+      height: 3px;
+      background: #000;
+      border-radius: 2px;
+      transition: all 0.3s ease;
+    }
+
+    /* Mobile Menu */
+    .mobile-menu {
+      position: fixed;
+      top: 135px;
+      left: 0;
+      right: 0;
+      background: var(--dark-navy);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+      z-index: 1050;
+      transform: translateY(-100%);
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .mobile-menu.active {
+      transform: translateY(0);
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .mobile-menu-list {
+      list-style: none;
+      padding: 20px 0;
+      margin: 0;
+    }
+
+    .mobile-menu-link {
+      display: block;
+      padding: 15px 25px;
+      color: rgba(255, 255, 255, 0.95);
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .mobile-menu-link:hover,
+    .mobile-menu-link.active {
+      color: var(--primary-orange);
+      background: rgba(245, 179, 1, 0.06);
+      padding-left: 35px;
+    }
+
+    /* Main Content */
+    .main-content {
+      min-height: 100vh;
+      margin-top: 135px;
+    }
+
+    /* Hero Slider */
+    .hero-slider {
+      position: relative;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .slide {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .slide.active {
+      opacity: 1;
+    }
+
+    .slide::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(135deg, rgba(26, 31, 38, 0.78), rgba(15, 18, 22, 0.92));
+      z-index: 1;
+    }
+
+    .slide-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: white;
+      max-width: 860px;
+      padding: 0 20px;
+      animation: slideInUp 1s ease-out;
+    }
+
+    .slide-content h1 {
+      font-size: 4rem;
+      font-weight: 900;
+      margin-bottom: 20px;
+      background: linear-gradient(45deg, #ffffff, var(--primary-orange));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .slide-content p {
+      font-size: 1.35rem;
+      margin-bottom: 30px;
+      opacity: 0.9;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .slide-content .btn {
+      padding: 15px 40px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+      margin: 0 10px;
+    }
+
+    .btn-primary-custom {
+      background: var(--primary-orange);
+      border: none;
+      color: #000;
+    }
+
+    .btn-primary-custom:hover {
+      background: var(--primary-orange);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(245, 179, 1, 0.25);
+    }
+
+    .btn-outline-custom {
+      border: 2px solid rgba(255, 255, 255, 0.8);
+      color: white;
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-outline-custom:hover {
+      background: rgba(255, 255, 255, 0.12);
+      color: white;
+    }
+
+    /* Slider Navigation */
+    .slider-nav {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 15px;
+      z-index: 3;
+    }
+
+    .nav-dot {
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.35);
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .nav-dot.active {
+      background: var(--primary-orange);
+      transform: scale(1.2);
+    }
+
+    .slider-arrows {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 3;
+      border: none;
+      background: transparent;
+      padding: 0;
+    }
+
+    .arrow {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: white;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .arrow:hover {
+      background: rgba(245, 179, 1, 0.20);
+      border-color: rgba(245, 179, 1, 0.45);
+      transform: scale(1.05);
+    }
+
+    .arrow.prev {
+      position: absolute;
+      left: 30px;
+    }
+
+    .arrow.next {
+      position: absolute;
+      right: 30px;
+    }
+
+    /* Services Section */
+    .services-section {
+      padding: 100px 0;
+      background: var(--light-gray);
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 80px;
+    }
+
+    .section-title h2 {
+      font-size: 3rem;
+      font-weight: 900;
+      color: var(--text-dark);
+      margin-bottom: 20px;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .section-title .highlight {
+      color: var(--primary-orange);
+    }
+
+    .section-title p {
+      font-size: 1.15rem;
+      color: var(--text-light);
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    /* Service Categories */
+    .service-category {
+      margin-bottom: 100px;
+    }
+
+    .category-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .category-header h3 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 15px;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .category-header p {
+      font-size: 1.05rem;
+      color: var(--text-light);
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    /* Service Cards Slider */
+    .service-slider-container {
+      position: relative;
+      overflow: hidden;
+      padding: 20px 0;
+      margin: 0 auto;
+      max-width: 100%;
+    }
+
+    .service-slider {
+      display: flex;
+      transition: transform 0.5s ease;
+      gap: 30px;
+      width: max-content;
+    }
+
+    .service-card {
+      width: 350px;
+      background: var(--primary-green);
+      border-radius: 25px;
+      overflow: hidden;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+      transition: all 0.4s ease;
+      position: relative;
+      flex-shrink: 0;
+      border: 1px solid var(--border-soft);
+    }
+
+    .service-card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .service-image {
+      height: 250px;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+
+    .service-image::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(45deg, rgba(245, 179, 1, 0.35), rgba(15, 18, 22, 0.25));
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .service-card:hover .service-image::before {
+      opacity: 1;
+    }
+
+    .service-icon {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 3rem;
+      color: white;
+      opacity: 0;
+      transition: all 0.3s ease;
+    }
+
+    .service-card:hover .service-icon {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1.15);
+    }
+
+    .service-content {
+      padding: 30px;
+    }
+
+    .service-title {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 15px;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .service-description {
+      color: rgba(255, 255, 255, 0.75);
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .service-features {
+      list-style: none;
+      margin-bottom: 25px;
+      padding-left: 0;
+    }
+
+    .service-features li {
+      padding: 5px 0;
+      color: rgba(255, 255, 255, 0.75);
+      display: flex;
+      align-items: center;
+    }
+
+    .service-features li i {
+      color: var(--success-green);
+      margin-right: 10px;
+      width: 15px;
+    }
+
+    .service-price {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--primary-orange);
+      margin-bottom: 18px;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .service-btn {
+      background: var(--primary-orange);
+      color: #000;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-weight: 800;
+      transition: all 0.3s ease;
+      width: 100%;
+      text-decoration: none;
+      display: inline-block;
+      text-align: center;
+    }
+
+    .service-btn:hover {
+      transform: translateY(-2px);
+      color: #000;
+      box-shadow: 0 10px 25px rgba(245, 179, 1, 0.2);
+    }
+
+    /* Slider Controls */
+    .slider-controls {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .control-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border-soft);
+      color: white;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      margin: 0 10px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .control-btn:hover {
+      background: rgba(245, 179, 1, 0.14);
+      border-color: rgba(245, 179, 1, 0.4);
+      transform: scale(1.05);
+    }
+
+    .control-btn:disabled {
+      background: rgba(255, 255, 255, 0.05);
+      cursor: not-allowed;
+      transform: none;
+      opacity: 0.5;
+    }
+
+    /* CTA Section */
+    .cta-section {
+      padding: 100px 0;
+      background: linear-gradient(135deg, var(--primary-green) 0%, var(--dark-navy) 100%);
+      color: white;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .cta-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=2126&q=80') center/cover;
+      opacity: 0.08;
+      z-index: 1;
+    }
+
+    .cta-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .cta-content h2 {
+      font-size: 3rem;
+      font-weight: 900;
+      margin-bottom: 20px;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .cta-content p {
+      font-size: 1.25rem;
+      margin-bottom: 40px;
+      opacity: 0.9;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--dark-navy);
+      color: white;
+      padding: 80px 0 40px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .social-icons a {
+      width: 40px;
+      height: 40px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-soft);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255, 255, 255, 0.75);
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .social-icons a:hover {
+      background: rgba(245, 179, 1, 0.16);
+      color: var(--primary-orange);
+      transform: translateY(-3px);
+    }
+
+    /* Floating Action Buttons */
+    .floating-actions {
+      position: fixed;
+      bottom: 30px;
+      left: 30px;
+      z-index: 1000;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .float-btn {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-decoration: none;
+      font-size: 1.4rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
+    }
+
+    .float-btn:hover {
+      transform: scale(1.08);
+      color: white;
+    }
+
+    .float-btn.whatsapp {
+      background: var(--whatsapp-green);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+        box-shadow: 0 4px 15px rgba(37, 211, 102, 0.25);
+      }
+
+      50% {
+        transform: scale(1.05);
+        box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+      }
+
+      100% {
+        transform: scale(1);
+        box-shadow: 0 4px 15px rgba(37, 211, 102, 0.25);
+      }
+    }
+
+    @keyframes slideInUp {
+      from {
+        opacity: 0;
+        transform: translateY(50px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive Design */
+    @media (max-width: 1199px) {
+      .desktop-nav-menu {
+        gap: 20px;
+      }
+
+      .desktop-nav-link {
+        font-size: 0.9rem;
+      }
+
+      .service-card {
+        width: 320px;
+      }
+    }
+
+    @media (max-width: 991px) {
+      .desktop-nav-menu {
+        display: none;
+      }
+
+      .mobile-menu-toggle {
+        display: flex;
+      }
+
+      .contact-info {
+        display: none;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .slide-content h1 {
+        font-size: 2.5rem;
+      }
+
+      .slide-content p {
+        font-size: 1.1rem;
+      }
+
+      .section-title h2 {
+        font-size: 2rem;
+      }
+
+      .category-header h3 {
+        font-size: 1.8rem;
+      }
+
+      .service-card {
+        width: 280px;
+      }
+
+      .service-slider {
+        gap: 20px;
+      }
+
+      .slider-arrows {
+        display: none;
+      }
+
+      .floating-actions {
+        bottom: 20px;
+        left: 20px;
+      }
+
+      .cta-content h2 {
+        font-size: 2rem;
+      }
+
+      .service-slider-container {
+        padding: 20px 10px;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .slide-content h1 {
+        font-size: 2rem;
+      }
+
+      .service-card {
+        width: 260px;
+      }
+
+      .service-slider {
+        gap: 15px;
+      }
+
+      .service-content {
+        padding: 20px;
+      }
+
+      .service-price {
+        font-size: 1rem;
+      }
+
+      .section-title h2 {
+        font-size: 1.8rem;
+      }
+
+      .category-header h3 {
+        font-size: 1.5rem;
+      }
+
+      .slide-content .btn {
+        font-size: 1rem;
+        padding: 12px 30px;
+        margin: 5px;
+      }
+
+      .desktop-logo img {
+        width: 40px;
+        height: 40px;
+      }
+
+      .logo-title {
+        font-size: 1rem;
+      }
+
+      .logo-subtitle {
+        font-size: 0.7rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .service-card {
+        width: 240px;
+      }
+
+      .service-content {
+        padding: 15px;
+      }
+
+      .service-title {
+        font-size: 1.3rem;
+      }
+
+      .service-description {
+        font-size: 0.9rem;
+      }
+
+      .service-features li {
+        font-size: 0.9rem;
+      }
+
+      .control-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+      }
+    }
+  </style>
+    
+</head>
+
+<body>
+
+<header class="social-header" id="socialHeader">
+    <div class="social-header-content">
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <div class="contact-info">
+            <span><i class="fas fa-phone"></i> +254 7XX XXX XXX</span>
+            <span><i class="fas fa-envelope"></i> hello@tantarts.co.ke</span>
+        </div>
+    </div>
+</header>
+
+<nav class="desktop-nav" id="desktopNav">
+    <div class="container">
+        <div class="desktop-nav-content">
+            <a href="index-2.html" class="desktop-logo">
+                <img src="images/logo-placeholder.png" alt="TANT ARTS Logo">
+                <div class="logo-text">
+                    <div class="logo-title">TANT ARTS</div>
+                    <div class="logo-subtitle">Online Visibility</div>
+                </div>
+            </a>
+
+            <ul class="desktop-nav-menu">
+                <li><a href="index-2.html" class="desktop-nav-link">Home</a></li>
+                <li><a href="about.html" class="desktop-nav-link">About Us</a></li>
+                <li><a href="shop.html" class="desktop-nav-link">Packages</a></li>
+                <li><a href="services.html" class="desktop-nav-link active">Services</a></li>
+                <li><a href="#" class="desktop-nav-link">Blog</a></li>
+                <li><a href="portfolio.html" class="desktop-nav-link">Portfolio</a></li>
+                <li><a href="#" class="desktop-nav-link">Partners</a></li>
+                <li><a href="contact.html" class="desktop-nav-link">Contact</a></li>
+            </ul>
+
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <div class="hamburger-icon">
+                    <div class="hamburger-line"></div>
+                    <div class="hamburger-line"></div>
+                    <div class="hamburger-line"></div>
+                </div>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-menu-list">
+        <li><a href="index-2.html" class="mobile-menu-link">Home</a></li>
+        <li><a href="about.html" class="mobile-menu-link">About Us</a></li>
+        <li><a href="shop.html" class="mobile-menu-link">Packages</a></li>
+        <li><a href="services.html" class="mobile-menu-link active">Services</a></li>
+        <li><a href="#" class="mobile-menu-link">Blog</a></li>
+        <li><a href="portfolio.html" class="mobile-menu-link">Portfolio</a></li>
+        <li><a href="#" class="mobile-menu-link">Partners</a></li>
+        <li><a href="contact.html" class="mobile-menu-link">Contact</a></li>
+    </ul>
+</div>
+
+<!-- Main Content --> <main class="main-content" id="mainContent"> <!-- Hero Slider --> <section class="hero-slider" id="heroSlider"> <!-- Slide 1 --> <div class="slide active" style="background-image: url('images/kings digital 9.jpg')"> <div class="slide-content"> <h1>Online Visibility That Converts</h1> <p>Marketing + premium visuals that turn attention into inquiries, bookings, and sales.</p> <a href="#services" class="btn btn-primary-custom">Explore Services</a> <a href="https://wa.me/2547XXXXXXXX?text=Hello%20TANT%20ARTS!%20I%27d%20like%20to%20book%20an%20appointment." class="btn btn-outline-custom" target="_blank" rel="noopener">Book Appointment</a> </div> </div> <!-- Slide 2 --> <div class="slide" style="background-image: url('images/kings digital 1.png')"> <div class="slide-content"> <h1>Photography & Brand Content</h1> <p>Clean, premium visuals that build trust fast and make your brand look expensive online.</p> <a href="#branding-design" class="btn btn-primary-custom">See Creative Services</a> <a href="portfolio.html" class="btn btn-outline-custom">View Our Work</a> </div> </div> <!-- Slide 3 --> <div class="slide" style="background-image: url('images/kings digital 4.png')"> <div class="slide-content"> <h1>Videography That Drives Action</h1> <p>Reels, ads, events and brand stories—shot and edited for retention and results.</p> <a href="#web-development" class="btn btn-primary-custom">See Marketing Services</a> <a href="contact.html" class="btn btn-outline-custom">Talk To Us</a> </div> </div> <!-- Slider Navigation --> <div class="slider-nav"> <div class="nav-dot active" data-slide="0"></div> <div class="nav-dot" data-slide="1"></div> <div class="nav-dot" data-slide="2"></div> </div> <!-- Slider Arrows --> <button class="arrow prev slider-arrows" id="prevSlide" aria-label="Previous slide"> <i class="fas fa-chevron-left"></i> </button> <button class="arrow next slider-arrows" id="nextSlide" aria-label="Next slide"> <i class="fas fa-chevron-right"></i> </button> </section>
+<!-- Hero Slider -->
+<!-- Services Section --> <section class="services-section" id="services"> <div class="container"> <div class="section-title"> <h2>Our <span class="highlight">Services</span></h2> <p> Choose the level that matches your goals and budget: <b>Starter</b> (simple & clean), <b>Growth</b> (marketing-focused), or <b>Premium</b> (full production + strategy). Every service is built to increase visibility and drive action. </p> </div> <!-- Creative / Branding & Production --> <div class="service-category" id="branding-design"> <div class="category-header"> <h3>Creative Production & Branding</h3> <p>Photography, videography, and creative direction designed to position your brand as premium and conversion-ready.</p> </div> <div class="service-slider-container"> <div class="service-slider" id="brandingSlider"> <!-- Brand Photography --> <div class="service-card"> <div class="service-image" style="background-image: url('images/1.jpg')"> <div class="service-icon"><i class="fas fa-camera"></i></div> </div> <div class="service-content"> <h4 class="service-title">Brand Photography</h4> <p class="service-description"> Professional photos that make your business look trustworthy and high-quality—perfect for social media, websites, and campaigns. </p> <ul class="service-features"> <li><i class="fas fa-check"></i> Starter: quick shoot + clean edits</li> <li><i class="fas fa-check"></i> Growth: brand look + multiple setups</li> <li><i class="fas fa-check"></i> Premium: full direction + campaign-ready set</li> <li><i class="fas fa-check"></i> Delivery: social + web formats</li> </ul> <div class="service-price">Packages: Starter • Growth • Premium (On Request)</div> <a href="https://wa.me/2547XXXXXXXX?text=Hi%20TANT%20ARTS!%20I%27m%20interested%20in%20Brand%20Photography.%20Please%20share%20Starter%2FGrowth%2FPremium%20options." class="service-btn" target="_blank" rel="noopener">Book Appointment</a> </div> </div> <!-- Reels/Ads --> <div class="service-card"> <div class="service-image" style="background-image: url('images/kings digital 9.jpg')"> <div class="service-icon"><i class="fas fa-film"></i></div> </div> <div class="service-content"> <h4 class="service-title">Reels & Ads (Short-Form)</h4> <p class="service-description"> Short videos built for retention and results—hooks, pacing, captions, and brand-aligned editing that drives inquiries. </p> <ul class="service-features"> <li><i class="fas fa-check"></i> Starter: 1–2 reels, clean edit</li> <li><i class="fas fa-check"></i> Growth: multiple reels + captions</li> <li><i class="fas fa-check"></i> Premium: ad-ready variations + strategy</li> <li><i class="fas fa-check"></i> Formats for IG/TikTok/FB</li> </ul> <div class="service-price">Packages: Starter • Growth • Premium (On Request)</div> <a href="https://wa.me/2547XXXXXXXX?text=Hi%20TANT%20ARTS!%20I%27m%20interested%20in%20Reels%20%26%20Ads.%20Please%20share%20Starter%2FGrowth%2FPremium%20options." class="service-btn" target="_blank" rel="noopener">Book Appointment</a> </div> </div> <!-- Campaign Creatives --> <div class="service-card"> <div class="service-image" style="background-image: url('images/Stev Ride Tours and Car hire services 2.png')"> <div class="service-icon"><i class="fas fa-bullhorn"></i></div> </div> <div class="service-content"> <h4 class="service-title">Campaign Creatives</h4> <p class="service-description"> Designs that support your offers and launches—clean, consistent visuals that keep your brand looking professional. </p> <ul class="service-features"> <li><i class="fas fa-check"></i> Starter: simple posters/graphics</li> <li><i class="fas fa-check"></i> Growth: branded templates + variations</li> <li><i class="fas fa-check"></i> Premium: full campaign kit (launch-ready)</li> <li><i class="fas fa-check"></i> Social-ready export sizes</li> </ul> <div class="service-price">Packages: Starter • Growth • Premium (On Request)</div> <a href="https://wa.me/2547XXXXXXXX?text=Hi%20TANT%20ARTS!%20I%27m%20interested%20in%20Campaign%20Creatives.%20Please%20share%20Starter%2FGrowth%2FPremium%20options." class="service-btn" target="_blank" rel="noopener">Book Appointment</a> </div> </div> <!-- Editing --> <div class="service-card"> <div class="service-image" style="background-image: url('images/kings digital 6.png')"> <div class="service-icon"><i class="fas fa-scissors"></i></div> </div> <div class="service-content"> <h4 class="service-title">Editing & Post-Production</h4> <p class="service-description"> Turn raw footage into clean, premium content—better pacing, clearer messaging, and higher retention. </p> <ul class="service-features"> <li><i class="fas fa-check"></i> Starter: clean cuts + basic polish</li> <li><i class="fas fa-check"></i> Growth: captions + stronger pacing</li> <li><i class="fas fa-check"></i> Premium: color grade + audio polish + style</li> <li><i class="fas fa-check"></i> Exports for all platforms</li> </ul> <div class="service-price">Packages: Starter • Growth • Premium (On Request)</div> <a href="https://wa.me/2547XXXXXXXX?text=Hi%20TANT%20ARTS!%20I%27m%20interested%20in%20Editing%20%26%20Post-Production.%20Please%20share%20Starter%2FGrowth%2FPremium%20options." class="service-btn" target="_blank" rel="noopener">Book Appointment</a> </div> </div> <!-- Presence Setup --> <div class="service-card"> <div class="service-image" style="background-image: url('images/kings digital 10.jpg')"> <div class="service-icon"><i class="fas fa-star"></i></div> </div> <div class="service-content"> <h4 class="service-title">Brand Presence Setup</h4> <p class="service-description"> Make your pages look consistent and professional—so new visitors trust you faster and take action. </p> <ul class="service-features"> <li><i class="fas fa-check"></i> Starter: profile cleanup + basics</li> <li><i class="fas fa-check"></i> Growth: highlights + content direction</li> <li><i class="fas fa-check"></i> Premium: full brand layout + messaging</li> <li><i class="fas fa-check"></i> Conversion-ready bio + structure</li> </ul> <div class="service-price">Packages: Starter • Growth • Premium (On Request)</div> <a href="https://wa.me/2547XXXXXXXX?text=Hi%20TANT%20ARTS!%20I%27m%20interested%20in%20Brand%20Presence%20Setup.%20Please%20share%20Starter%2FGrowth%2FPremium%20options." class="service-btn" target="_blank" rel="noopener">Book Appointment</a> </div> </div> </div> <div class="slider-controls"> <button class="control-btn" id="brandingPrev" aria-label="Previous services"><i class="fas fa-chevron-left"></i></button> <button class="control-btn" id="brandingNext" aria-label="Next services"><i class="fas fa-chevron-right"></i></button> </div> </div> </div> <!-- Marketing & Visibility --> <div class="service-category" id="web-development"> <div class="category-header"> <h3>Marketing & Online Visibility</h3> <p>Strategy + execution that turns content into attention, attention into inquiries, and inquiries into bookings.</p> </div> <div class="service-slider-container"> <div class="service-slider" id="webSlider"> <!-- Content Strategy --> <div class="service-card"> <div class="service-image" style="background-image: url('images/solidarity contractors.png')"> <div class="service-icon"><i class="fas fa-chess"></i></div> </div> <div class="service-content"> <h4 class="service-title">Content Strategy</h4> <p class="service-description"> A clear plan for what to post, how to say it, and how to convert attention consistently—without guessing. </p> <ul class="service-features"> <li><i class="fas fa-check"></i> Starter: simple content pillars</li> <li><i class="fas fa-check"></i> Growth: weekly posting system + angles</li> <li><i class="fas fa-check"></i> Premium: full strategy + campaign mapping</li> <li><i class="fas fa-check"></i> CTA + booking flow guidance</li> </ul> <div class="service-price">Packages: Starter • Growth • Premium (On Request)</div> <a href="https://wa.me/2547XXXXXXXX?text=Hi%20TANT%20ARTS!%20I%27m%20interested%20in%20Content%20Strategy.%20Please%20share%20Starter%2FGrowth%2FPremium%20options." class="service-btn" target="_blank" rel="noopener">Book Appointment</a> </div> </div> <!-- Campaign Planning --> <div class="service-card"> <div class="service-image" style="background-image: url('images/kingsfurnnature.png')"> <div class="service-icon"><i class="fas fa-calendar-check"></i></div> </div> <div class="service-content"> <h4 class="service-title">Campaign Planning</h4> <p class="service-description"> Plan launches and offers with visuals and videos designed for results—so you post with purpose, not noise. </p> <ul class="service-features"> <li><i class="fas fa-check"></i> Starter: promo plan + basic assets</li> <li><i class="fas fa-check"></i> Growth: creative direction + schedule</li> <li><i class="fas fa-check"></i> Premium: full campaign kit + performance focus</li> <li><i class="fas fa-check"></i> Messaging + offer framing</li> </ul> <div class="service-price">Packages: Starter • Growth • Premium (On Request)</div> <a href="https://wa.me/2547XXXXXXXX?text=Hi%20TANT%20ARTS!%20I%27m%20interested%20in%20Campaign%20Planning.%20Please%20share%20Starter%2FGrowth%2FPremium%20options." class="service-btn" target="_blank" rel="noopener">Book Appointment</a> </div> </div> <!-- Social Media Visibility --> <div class="service-card"> <div class="service-image" style="background-image: url('images/maakazi dashboad.png')"> <div class="service-icon"><i class="fas fa-chart-line"></i></div> </div> <div class="service-content"> <h4 class="service-title">Social Media Visibility</h4> <p class="service-description"> Consistency + quality execution that keeps your brand visible, professional, and top-of-mind. </p> <ul class="service-features"> <li><i class="fas fa-check"></i> Starter: posting support (basic)</li> <li><i class="fas fa-check"></i> Growth: reels + creatives + consistency</li> <li><i class="fas fa-check"></i> Premium: full content engine + direction</li> <li><i class="fas fa-check"></i> CTA-driven packaging</li> </ul> <div class="service-price">Packages: Starter • Growth • Premium (On Request)</div> <a href="https://wa.me/2547XXXXXXXX?text=Hi%20TANT%20ARTS!%20I%27m%20interested%20in%20Social%20Media%20Visibility.%20Please%20share%20Starter%2FGrowth%2FPremium%20options." class="service-btn" target="_blank" rel="noopener">Book Appointment</a> </div> </div> <!-- Work Showcase Support --> <div class="service-card"> <div class="service-image" style="background-image: url('images/stephen.png')"> <div class="service-icon"><i class="fas fa-images"></i></div> </div> <div class="service-content"> <h4 class="service-title">Work Showcase Support</h4> <p class="service-description"> Present your work in a clean, structured way that builds trust fast and shortens the buying decision. </p> <ul class="service-features"> <li><i class="fas fa-check"></i> Starter: basic portfolio structure</li> <li><i class="fas fa-check"></i> Growth: captions + proof + flow</li> <li><i class="fas fa-check"></i> Premium: high-converting showcase system</li> <li><i class="fas fa-check"></i> Booking-ready presentation</li> </ul> <div class="service-price">Packages: Starter • Growth • Premium (On Request)</div> <a href="https://wa.me/2547XXXXXXXX?text=Hi%20TANT%20ARTS!%20I%27m%20interested%20in%20Work%20Showcase%20Support.%20Please%20share%20Starter%2FGrowth%2FPremium%20options." class="service-btn" target="_blank" rel="noopener">Book Appointment</a> </div> </div> <!-- Event Coverage --> <div class="service-card"> <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&h=400')"> <div class="service-icon"><i class="fas fa-calendar-day"></i></div> </div> <div class="service-content"> <h4 class="service-title">Event Coverage</h4> <p class="service-description"> Photo + video coverage designed for post-event marketing—highlights, recaps, and social-ready edits. </p> <ul class="service-features"> <li><i class="fas fa-check"></i> Starter: basic coverage + selection</li> <li><i class="fas fa-check"></i> Growth: highlights + recap video</li> <li><i class="fas fa-check"></i> Premium: full story coverage + fast delivery</li> <li><i class="fas fa-check"></i> Social-ready formats</li> </ul> <div class="service-price">Packages: Starter • Growth • Premium (On Request)</div> <a href="https://wa.me/2547XXXXXXXX?text=Hi%20TANT%20ARTS!%20I%27m%20interested%20in%20Event%20Coverage.%20Please%20share%20Starter%2FGrowth%2FPremium%20options." class="service-btn" target="_blank" rel="noopener">Book Appointment</a> </div> </div> </div> <div class="slider-controls"> <button class="control-btn" id="webPrev" aria-label="Previous services"><i class="fas fa-chevron-left"></i></button> <button class="control-btn" id="webNext" aria-label="Next services"><i class="fas fa-chevron-right"></i></button> </div> </div> </div> </div> </section> <!-- CTA Section --> <section class="cta-section"> <div class="container"> <div class="cta-content"> <h2>Ready to Book TANT ARTS?</h2> <p>Tell us what you need. We’ll recommend the right package (Starter / Growth / Premium) based on your goals and timeline.</p> <div class="d-flex justify-content-center gap-3 flex-wrap"> <a href="https://wa.me/2547XXXXXXXX?text=Hello%20TANT%20ARTS!%20I%27d%20like%20to%20book%20an%20appointment%20and%20see%20Starter%2FGrowth%2FPremium%20packages." class="btn btn-light btn-lg" target="_blank" rel="noopener"> <i class="fab fa-whatsapp me-2"></i> Book on WhatsApp </a> <a href="contact.html" class="btn btn-outline-light btn-lg"> <i class="fas fa-envelope me-2"></i> Contact Us </a> </div> </div> </div> </section>
+
+<!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 mb-4">
+            <h5 class="d-flex align-items-center gap-2">
+              <img src="images/logo-placeholder.png" alt="TANT ARTS"
+                style="width:24px;height:24px;border-radius:6px;border:1px solid rgba(255,255,255,.18);" />
+              TANT ARTS
+            </h5>
+            <p class="mb-3" style="color:var(--text-2);">Online Marketing & Branding Through Visibility</p>
+            <p class="mb-3" style="color:var(--text-2);">Photography and videography built for attention, trust, and conversion.</p>
+            <div class="social-icons">
+              <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+              <a href="#" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-twitter"></i></a>
+              <a href="#" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 mb-4">
+            <h6>Quick Links</h6>
+            <ul class="list-unstyled">
+              <li><a href="index-2.html" class="text-white-50">Home</a></li>
+              <li><a href="about.html" class="text-white-50">About</a></li>
+              <li><a href="services.html" class="text-white-50">Services</a></li>
+              <li><a href="portfolio.html" class="text-white-50">Portfolio</a></li>
+              <li><a href="contact.html" class="text-white-50">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-6 mb-4">
+            <h6>Services</h6>
+            <ul class="list-unstyled">
+              <li><a href="services.html" class="text-white-50">Online Marketing</a></li>
+              <li><a href="services.html" class="text-white-50">Branding & Visibility</a></li>
+              <li><a href="services.html" class="text-white-50">Photography</a></li>
+              <li><a href="services.html" class="text-white-50">Videography</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 mb-4">
+            <h6>Contact Information</h6>
+            <ul class="list-unstyled" style="color:var(--text-2);">
+              <li class="mb-2"><i class="fas fa-phone me-2"></i> +254 7XX XXX XXX</li>
+              <li class="mb-2"><i class="fas fa-envelope me-2"></i> hello@tantarts.co.ke</li>
+              <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> Nairobi, Kenya</li>
+              <li><i class="fas fa-briefcase me-2"></i> <a href="portfolio.html" class="text-white-50">Our Work</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="my-4" style="border-color:rgba(255,255,255,.12);" />
+        <div class="text-center">
+          <p class="mb-0" style="color:var(--text-2);">&copy; 2026 TANT ARTS. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+</main>
+
+
+<div class="floating-actions">
+    <a href="https://wa.me/2547XXXXXXXX" class="float-btn whatsapp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    
+</script>
+
+</body>
+</html>
